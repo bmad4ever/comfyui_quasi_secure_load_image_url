@@ -1,0 +1,23 @@
+[project]
+name = "comfyui_quasi_secure_load_image_url"
+description = "Fetch PNG, JPEG, WebP and SVG images via URL. Has SSRF protection, size limits, SVG sanitisation; however, no formal security audit has been performed."
+version = "0.1.0"
+license = {text = "MIT License"}
+dependencies = [
+    "aiohttp>=3.8.0",
+    "defusedxml>=0.7.1",
+    "brotli>=1.0.9", 
+    "resvg-py>=0.2.0",
+]
+
+[tool.setuptools]
+packages = []
+
+[project.urls]
+Repository = "https://github.com/bmad4ever/comfyui_quasi_secure_load_image_url"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "bmad4ever"
+DisplayName = "comfyui_quasi_secure_load_image_url"
+Icon = ""
